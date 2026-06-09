@@ -471,6 +471,10 @@ export default function Home() {
             </div>
           )}
         </section>
+
+        <footer className="pb-2 text-center text-xs font-bold leading-relaxed text-cyan-100/70 sm:text-sm">
+          Among Us IRL is an unofficial fan-made party tool and is not affiliated with Innersloth.
+        </footer>
       </div>
 
       {showEmergency && (
