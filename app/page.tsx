@@ -473,7 +473,13 @@ export default function Home() {
         </section>
 
         <footer className="pb-2 text-center text-xs font-bold leading-relaxed text-cyan-100/70 sm:text-sm">
-          Among Us IRL is an unofficial fan-made party tool and is not affiliated with Innersloth.
+          <p>Among Us IRL is an unofficial fan-made party tool and is not affiliated with Innersloth.</p>
+          <details className="mx-auto mt-2 max-w-xl">
+            <summary className="cursor-pointer">Privacy</summary>
+            <p className="mt-2">
+              No account is needed. Player names, role assignments, game progress, and sound preferences stay in this browser so you can resume. The game does not send that information to us, and it does not use advertising or analytics trackers. On a shared device, use nicknames and clear this site’s data in your browser settings when you’re done. Our hosting provider may process basic connection information, such as your IP address, to deliver and secure the site.
+            </p>
+          </details>
         </footer>
       </div>
 
