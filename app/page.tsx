@@ -480,6 +480,18 @@ export default function Home() {
               No account is needed. Player names, role assignments, game progress, and sound preferences stay in this browser so you can resume. The game does not send that information to us, and it does not use advertising or analytics trackers. On a shared device, use nicknames and clear this site’s data in your browser settings when you’re done. Our hosting provider may process basic connection information, such as your IP address, to deliver and secure the site.
             </p>
           </details>
+          {screen === "home" && (
+            <p className="mt-2">
+              For grown-ups: Enjoy the free tools from Bison 46 Labs?{" "}
+              <a
+                className="underline underline-offset-2 hover:text-white"
+                href="https://bison46.com/labs/among-us-irl/#buy-me-a-coffee"
+              >
+                Buy me a coffee
+              </a>
+              .
+            </p>
+          )}
         </footer>
       </div>
 
